@@ -1,0 +1,19 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", Tahoma, sans-serif; background: #fbf6ee; color: #3b2a1e; line-height: 1.5; }
+.hero { background: linear-gradient(135deg, #8c3b12, #d98a1f); color: #fff; text-align: center; padding: 3.5rem 1rem; }
+.hero h1 { font-size: 2.8rem; letter-spacing: 1px; }
+.hero p { margin-top: .5rem; opacity: .9; }
+main { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem; }
+.controls { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem; }
+#search { padding: .7rem 1rem; border: 1px solid #d8c7b0; border-radius: 999px; font-size: 1rem; }
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tab { border: 1px solid #d98a1f; background: transparent; color: #8c3b12; padding: .4rem 1rem; border-radius: 999px; cursor: pointer; font-size: .95rem; }
+.tab.active, .tab:hover { background: #d98a1f; color: #fff; }
+.menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 12px; padding: 1rem 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,.07); }
+.card h3 { display: flex; justify-content: space-between; gap: .5rem; font-size: 1.1rem; }
+.price { color: #8c3b12; font-weight: 700; white-space: nowrap; }
+.card p { font-size: .9rem; color: #6b5645; margin-top: .3rem; }
+.badge { display: inline-block; margin-top: .5rem; font-size: .7rem; text-transform: uppercase; background: #f3e3c8; padding: .1rem .5rem; border-radius: 4px; }
+.empty { text-align: center; color: #6b5645; margin-top: 2rem; }
+footer { text-align: center; padding: 2rem 1rem; color: #6b5645; font-size: .85rem; }

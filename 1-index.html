@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar El Zaman | Egyptian Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Dar El Zaman</h1>
+    <p>Authentic Egyptian kitchen, cooked the way grandma did.</p>
+  </header>
+  <main>
+    <section class="controls">
+      <input type="search" id="search" placeholder="Search the menu...">
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-category="all">All</button>
+        <button class="tab" data-category="appetizers">Appetizers</button>
+        <button class="tab" data-category="mains">Mains</button>
+        <button class="tab" data-category="desserts">Desserts</button>
+        <button class="tab" data-category="drinks">Drinks</button>
+      </div>
+    </section>
+    <section id="menu" class="menu"></section>
+    <p id="empty" class="empty" hidden>No items found.</p>
+  </main>
+  <footer>&copy; 2026 Dar El Zaman. Prices in EGP.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
